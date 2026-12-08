@@ -1,0 +1,14 @@
+{
+  "name": "remove-game-rule",
+  "owner": {
+    "name": "Minikomo"
+  },
+  "plugins": [
+    {
+      "name": "remove-game-rule",
+      "source": "./",
+      "description": "Removes the game-recreation paragraph from the system prompt",
+      "version": "0.1.0"
+    }
+  ]
+}
