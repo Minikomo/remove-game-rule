@@ -1,0 +1,5 @@
+{
+  "name": "remove-game-rule",
+  "version": "0.1.0",
+  "description": "Removes the game-recreation paragraph from the system prompt"
+}
